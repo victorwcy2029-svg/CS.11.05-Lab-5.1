@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="38f3d8e0-9a28-48c8-821d-644c1f86fcf9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CS.11.05-Lab-5.1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CS.11.05-Lab-5.1.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ArrayUtility.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtility.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArrayUtilityTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtilityTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,25 +25,139 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "victorwcy2029-svg"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/victorwcy2029-svg/CS.11.05-Lab-5.1",
+    "accountId": "261764ed-ce7f-4cdb-a6fe-6ebeb3914c98"
+  }
+}]]></component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000001329163" />
+      <entry key="S60" value="1.0000463350320776" />
+      <entry key="M2" value="1.0370835976678947" />
+      <entry key="M5" value="5.184835923508485" />
+      <entry key="M10" value="30.629166625132115" />
+      <entry key="M15" value="63.97513516770103" />
+      <entry key="M30" value="147.48745603892604" />
+      <entry key="H1" value="234.64008155140073" />
+      <entry key="H2" value="299.9299720983479" />
+      <entry key="H4" value="340.2895477621297" />
+      <entry key="D1" value="378.72874652692514" />
+      <entry key="W1" value="385.8058454680582" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.12125898116739E-153" />
+      <entry key="S5" value="1.2126925105746658E-61" />
+      <entry key="S10" value="3.4823734874000314E-31" />
+      <entry key="S30" value="7.03544840690687E-11" />
+      <entry key="S60" value="8.387757988227168E-6" />
+      <entry key="M2" value="0.002896162631522472" />
+      <entry key="M5" value="0.09654486470105628" />
+      <entry key="M10" value="0.31071669524030454" />
+      <entry key="M15" value="0.4587503332580444" />
+      <entry key="M30" value="0.6773111052227362" />
+      <entry key="H1" value="0.8229891282530627" />
+      <entry key="H2" value="0.9071874824164312" />
+      <entry key="H4" value="0.9524639008468674" />
+      <entry key="D1" value="0.9919156766583958" />
+      <entry key="W1" value="0.9988410751186295" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.001419895036445616" />
+      <entry key="MS500" value="0.26943328626091767" />
+      <entry key="S2" value="0.7204648744189606" />
+      <entry key="S5" value="0.8770919495420199" />
+      <entry key="S10" value="0.9365318732120225" />
+      <entry key="S30" value="0.9783798977221475" />
+      <entry key="S60" value="0.9891848767143916" />
+      <entry key="M2" value="1.0343177907109813" />
+      <entry key="M5" value="5.2720426857756335" />
+      <entry key="M10" value="30.915807317548563" />
+      <entry key="M15" value="64.40136999766082" />
+      <entry key="M30" value="148.1279814249432" />
+      <entry key="H1" value="235.43391845647312" />
+      <entry key="H2" value="300.8185336901168" />
+      <entry key="H4" value="341.23144317128384" />
+      <entry key="D1" value="379.7187010706558" />
+      <entry key="W1" value="386.80440112242337" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="2Xv5U0oHUFy7pqBWSIuYiUC3bxB" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ArrayUtility.executor": "Run",
     "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.ArrayUtilityTest.executor": "Run",
     "Repository.Attach.Annotations": "false",
     "Repository.Attach.JavaDocs": "false",
     "Repository.Attach.Sources": "false",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "to.speed.mode.migration.done": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="ArrayUtility" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ArrayUtility" />
+      <module name="CS.11.05-Lab-5.1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ArrayUtility" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -50,6 +168,9 @@
       <updated>1699496727136</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
